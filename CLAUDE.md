@@ -5,6 +5,7 @@ Key scripts:
 - npm run db:migrate
 - npm run check (typecheck + lint)
 - npm run test
+- npm run -s prod:logs -- [journalctl args] (read-only production app logs)
 
 Logging: Provide errors to pino under the err key (logger.error({err}, "message"))
 
