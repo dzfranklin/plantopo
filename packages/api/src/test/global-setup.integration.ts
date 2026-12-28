@@ -33,7 +33,7 @@ export async function setup() {
       )
       .start(),
     new RedisContainer("docker.io/redis:7-alpine").withReuse().start(),
-    new MinioContainer("docker.io/minio/minio:RELEASE.2025-09-07T16-13-09Z")
+    new MinioContainer("docker.io/pgsty/minio:RELEASE.2026-08-04T00-00-00Z")
       .withReuse()
       .start(),
   ]);
