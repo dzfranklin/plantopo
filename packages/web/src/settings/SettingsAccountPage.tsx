@@ -77,8 +77,8 @@ export default function SettingsAccountPage() {
   });
 
   const unlinkAccount = useMutation({
-    mutationFn: async (providerId: string) => {
-      const { error } = await authClient.unlinkAccount({ providerId });
+    mutationFn: async (accountId: string) => {
+      const { error } = await authClient.unlinkAccount({ accountId });
       if (error) throw error;
     },
     onSuccess: () => {
@@ -165,7 +165,7 @@ export default function SettingsAccountPage() {
                   <Button
                     variant="outline"
                     size="sm"
-                    onClick={() => unlinkAccount.mutate(account.providerId)}
+                    onClick={() => unlinkAccount.mutate(account.id)}
                     disabled={unlinkAccount.isPending}>
                     Disconnect
                   </Button>

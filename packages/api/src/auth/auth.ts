@@ -92,6 +92,9 @@ export const auth = betterAuth({
       tileKey: {
         type: "string",
         required: true,
+        // better-auth rejects sign ups if it can't see a default, even though
+        // the drizzle schema has one
+        defaultValue: (): string => schema.generateTileKey(),
         input: false,
       },
       eduAccess: {
