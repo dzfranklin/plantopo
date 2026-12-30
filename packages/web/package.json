@@ -63,7 +63,7 @@
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.5.2",
     "globals": "^17.4.0",
-    "maplibre-gl": "*",
+    "maplibre-gl": "^5.21.1",
     "msw": "^2.14.3",
     "playwright": "^1.59.1",
     "rollup-plugin-license": "^3.7.1",
